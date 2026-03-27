@@ -1,0 +1,23 @@
+ID: E001
+Name: Alice Johnson
+Department: Engineering
+Position: Software Developer
+Salary: 85000
+
+ID: E002
+Name: Bob Wilson
+Department: Marketing
+Position: Manager
+Salary: 95000
+
+ID: E003
+Name: Carol Davis
+Department: HR
+Position: Specialist
+Salary: 75000
+
+ID: E004
+Name: David Brown
+Department: Engineering
+Position: Senior Developer
+Salary: 105000
